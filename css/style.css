@@ -420,3 +420,12 @@ body.gs-mode td.col-feat { display: none; }
     color: #1f4e44;
 }
 .gs-tip b { color: #0e7c56; }
+
+/* ============ 分部标题行（仅占行位，不套定额） ============ */
+#tableBody tr.row-section td {
+    background: #eef3f5 !important;
+    color: #4a6b74;
+    font-weight: 600;
+    border-bottom: 1px solid #d9e3e7;
+}
+#tableBody tr.row-section td.cell-qcode { color: #8a9aa2; font-weight: 400; font-size: 12px; }
