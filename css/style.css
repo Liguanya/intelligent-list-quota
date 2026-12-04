@@ -400,3 +400,23 @@ td.cell-qname { white-space: normal; min-width: 150px; word-break: break-word; }
 .site-foot .sf-dim { color: #9aa8ae; font-size: 11px; }
 .site-foot .sf-sep { margin: 0 8px; color: #c8d2d7; }
 /* SITE-FOOT:END */
+
+/* ============ 概算模式（?mode=gs）：隐藏清单编码列与项目特征列 ============ */
+body.gs-mode th.col-lc,
+body.gs-mode td.col-lc,
+body.gs-mode th.col-feat,
+body.gs-mode td.col-feat { display: none; }
+
+/* 概算模式提示条 */
+.gs-tip {
+    max-width: 1240px;
+    margin: 0 auto 14px;
+    padding: 11px 16px;
+    background: #e9f7f3;
+    border-left: 4px solid #17a673;
+    border-radius: 5px;
+    font-size: 13px;
+    line-height: 1.75;
+    color: #1f4e44;
+}
+.gs-tip b { color: #0e7c56; }
