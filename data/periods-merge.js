@@ -1,7 +1,8 @@
 /* ============================================================
- * 天津造价信息 2026年1-10期 合并（data/periods-2026.js）
+ * 天津造价信息 2026年1-11期 合并（data/periods-2026.js）
  * 作用：把官方期刊提取的电缆桥架价格按期并入 INTELLI_PRICE_PERIODS
  * 口径：除税价（中间价÷1.13）；桥架按宽度取同宽档中位价
+ * 2026-12-21：11 期已发布，取消「不设 11 月期」的硬编码
  * ============================================================ */
 (function () {
   var T = (typeof window !== 'undefined' && window.TJ_PERIODS_2026) || [];
@@ -58,8 +59,6 @@
     o.infoCount = n;
     if (!exist) P.push(o);
   });
-  // 2026 年 11 月造价信息尚未发布，不设 11 月期，统一按 10 月信息价 + 市场价计入
-  for (var q = P.length - 1; q >= 0; q--) if (P[q].period === '2026-11') P.splice(q, 1);
   function pk(s) { var a = String(s || '').split('-'); return (parseInt(a[0], 10) || 0) * 100 + (parseInt(a[1], 10) || 0); }
   P.sort(function (a, b) { return pk(b.period) - pk(a.period); });
 })();
